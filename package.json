@@ -1,0 +1,25 @@
+{
+	"name": "shoxrux-package",
+	"version": "1.0.2",
+	"type": "module",
+	"description": "npm package",
+	"main": "src/index.js",
+	"files": [
+		"src"
+	],
+	"scripts": {
+		"dev": "node ./index.js",
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"keywords": [
+		"summa",
+		"calc",
+		"javascript",
+		"typescript",
+		"ts",
+		"js",
+		"java"
+	],
+	"author": "Shoxruxbek azizbeksh202@gmail.com +998932096053",
+	"license": "MIT"
+}
